@@ -1,25 +1,54 @@
-# Flashcard Study App (#10 of 100 Projects Roadmap)
+# Flashcard App
 
-A flashcard study app with deck management and spaced repetition-style review, built with React + Vite.
+> A React study app with **3D flip animation**, session tracking, and spaced-repetition-friendly controls.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+
+---
 
 ## Features
 
-- Create flashcard decks with name and subject tag
-- Add cards to a deck (front question, back answer)
-- Study mode: shows card front, click or press Space to flip with CSS 3D animation
-- Mark cards as "Got it ✓" or "Try again ✗"
-- Study session stats: correct count, percentage, session time
-- Cards marked "Try again" return to the queue
-- Results summary with score and motivational message after finishing deck
-- Deck list shows name, card count, last studied date, average score
-- Edit and delete cards and decks
-- All data persisted in localStorage
-- Sample deck pre-loaded: "JavaScript Basics" with 8 real JS questions
+- **3D flip animation** — click to reveal the answer
+- Keyboard shortcuts — `Space` to flip, `→` next, `←` previous
+- Mark cards as **Known** or **Still Learning**
+- Session stats — accuracy percentage, cards reviewed
+- Shuffle mode — randomise card order
+- Create custom decks with your own questions and answers
+- Progress saved to `localStorage`
+- Responsive design
 
-## Run
+---
+
+## Run Locally
 
 ```bash
-npm install && npm run dev
+git clone https://github.com/Manzi-ol/flashcard-app
+cd flashcard-app
+npm install
+npm run dev
 ```
 
-## Part of Manzi's 100 GitHub Projects Roadmap
+---
+
+## Keyboard Shortcuts
+
+| Key | Action |
+|-----|--------|
+| `Space` | Flip card |
+| `→` | Next card |
+| `←` | Previous card |
+| `K` | Mark as Known |
+| `L` | Mark as Still Learning |
+
+---
+
+## Tech Stack
+
+- **React 18** — Components & state management
+- **CSS 3D transforms** — Flip animation
+- **localStorage** — Progress persistence
+
+---
+
+*Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #10*
